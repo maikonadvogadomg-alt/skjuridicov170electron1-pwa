@@ -1,2 +1,1 @@
-# skjuridicov170electron1-pwa
-PWA publicado pelo APK Builder
+# sk-juridico-v170-electron-1
